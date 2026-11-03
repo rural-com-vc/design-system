@@ -1,0 +1,12 @@
+<!-- @dsCard group="Formulários" height=100 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"></head>
+<body>
+<div id="root" class="rl-raiz"></div>
+<script>
+var R = window.Rural, h = React.createElement;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div',{className:'rl-linha',style:{alignItems:'flex-start'}},h(R.Campo,{rotulo:'Nome da meta',defaultValue:'Captação Fundo II'}),h(R.Campo,{rotulo:'BU',opcoes:['Rural Asset','Rural Capital','Rural Holding']}),h(R.Campo,{rotulo:'Valor alvo',defaultValue:'abc',erro:'Use só números, como 1500000.'})));
+</script>
+</body>
+</html>

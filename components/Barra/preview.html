@@ -1,0 +1,12 @@
+<!-- @dsCard group="Estado" height=84 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"></head>
+<body>
+<div id="root" class="rl-raiz"></div>
+<script>
+var R = window.Rural, h = React.createElement;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div',{className:'rl-pilha',style:{maxWidth:360}},h('div',null,h('div',{className:'rl-mudo'},'Captação Fundo II, 72%'),h(R.Barra,{valor:0.72,rotulo:'Captação'})),h('div',null,h('div',{className:'rl-mudo'},'Despesas sob orçamento, 38%'),h(R.Barra,{valor:0.38,risco:true,rotulo:'Despesas'}))));
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<!-- @dsCard group="Estrutura" height=340 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"></head>
+<body>
+<div id="root" class="rl-raiz"></div>
+<script>
+var R = window.Rural, h = React.createElement;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div',{style:{height:330,display:'flex'}},h(R.MenuLateral,{logo:'../../assets/Logos/rural-logo.png',logoEscuro:'../../assets/Logos/rural-logo-escuro.png',produto:'Controladoria',usuario:'Thomaz',sair:h('a',{href:'#',style:{color:'inherit',textDecoration:'none'}},'Sair'),itens:[{rotulo:'Visão geral',ativo:true},{rotulo:'Frentes'},{rotulo:'Metas'},{rotulo:'Calendário'},{rotulo:'Tarefas'},{rotulo:'Financeiro'}]})));
+</script>
+</body>
+</html>

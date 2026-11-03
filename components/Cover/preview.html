@@ -1,0 +1,48 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8">
+<style>
+html, body { margin: 0; background: var(--fundo); }
+.capa { position: relative; width: 960px; height: 288px; overflow: hidden; }
+.capa svg { position: absolute; left: 0; top: 0; }
+.verde { fill: var(--verde); }
+.tinta { fill: var(--texto); }
+.escuro { fill: var(--verde-escuro); }
+.sulco { fill: var(--fundo); rx: var(--raio-chip); }
+.bloco { rx: var(--raio-cartao); }
+.texto { position: absolute; left: 40px; bottom: 40px; max-width: 440px; }
+.nome { font: 600 120px/.92 var(--font-titulo); color: var(--texto); letter-spacing: -0.02em; margin: 0; }
+.lema { font: 400 14px/20px var(--font-texto); color: var(--texto-2); margin: 16px 0 0; }
+</style></head>
+<body>
+<div class="capa">
+<!--
+blocks: verde 288x320 slab bleeding off top, right and bottom; verde-escuro 112x168 and texto 112x104 stacked beside it (raio-cartao).
+arrangement: one large green field with two satellites in a narrow column to its left, gap esp-16.
+pattern: planting rows (sulcos) cut out of the green in the ground colour, pills of raio-chip at a 24px pitch, because Rural is agro and the field is its literal motif.
+steps and radii: gap esp-16, row pitch esp-24, pill 40x8, radii raio-cartao, raio-chip.
+-->
+<svg width="960" height="288" viewBox="0 0 960 288" aria-hidden="true">
+  <rect class="escuro bloco" x="512" y="-12" width="112" height="168"/>
+  <rect class="tinta bloco" x="512" y="172" width="112" height="128"/>
+  <rect class="verde bloco" x="640" y="-12" width="332" height="312"/>
+  <g>
+    <rect class="sulco" x="672" y="36" width="40" height="8"/><rect class="sulco" x="728" y="36" width="40" height="8"/><rect class="sulco" x="784" y="36" width="40" height="8"/><rect class="sulco" x="840" y="36" width="40" height="8"/><rect class="sulco" x="896" y="36" width="40" height="8"/>
+    <rect class="sulco" x="700" y="60" width="40" height="8"/><rect class="sulco" x="756" y="60" width="40" height="8"/><rect class="sulco" x="812" y="60" width="40" height="8"/><rect class="sulco" x="868" y="60" width="40" height="8"/>
+    <rect class="sulco" x="672" y="84" width="40" height="8"/><rect class="sulco" x="728" y="84" width="40" height="8"/><rect class="sulco" x="784" y="84" width="40" height="8"/><rect class="sulco" x="840" y="84" width="40" height="8"/><rect class="sulco" x="896" y="84" width="40" height="8"/>
+    <rect class="sulco" x="700" y="108" width="40" height="8"/><rect class="sulco" x="756" y="108" width="40" height="8"/><rect class="sulco" x="812" y="108" width="40" height="8"/><rect class="sulco" x="868" y="108" width="40" height="8"/>
+    <rect class="sulco" x="672" y="132" width="40" height="8"/><rect class="sulco" x="728" y="132" width="40" height="8"/><rect class="sulco" x="784" y="132" width="40" height="8"/><rect class="sulco" x="840" y="132" width="40" height="8"/><rect class="sulco" x="896" y="132" width="40" height="8"/>
+    <rect class="sulco" x="700" y="156" width="40" height="8"/><rect class="sulco" x="756" y="156" width="40" height="8"/><rect class="sulco" x="812" y="156" width="40" height="8"/><rect class="sulco" x="868" y="156" width="40" height="8"/>
+    <rect class="sulco" x="672" y="180" width="40" height="8"/><rect class="sulco" x="728" y="180" width="40" height="8"/><rect class="sulco" x="784" y="180" width="40" height="8"/><rect class="sulco" x="840" y="180" width="40" height="8"/><rect class="sulco" x="896" y="180" width="40" height="8"/>
+    <rect class="sulco" x="700" y="204" width="40" height="8"/><rect class="sulco" x="756" y="204" width="40" height="8"/><rect class="sulco" x="812" y="204" width="40" height="8"/><rect class="sulco" x="868" y="204" width="40" height="8"/>
+    <rect class="sulco" x="672" y="228" width="40" height="8"/><rect class="sulco" x="728" y="228" width="40" height="8"/><rect class="sulco" x="784" y="228" width="40" height="8"/><rect class="sulco" x="840" y="228" width="40" height="8"/><rect class="sulco" x="896" y="228" width="40" height="8"/>
+  </g>
+</svg>
+<div class="texto">
+  <p class="nome">Rural</p>
+  <p class="lema">Um só visual para todas as plataformas da Rural.</p>
+</div>
+</div>
+</body>
+</html>

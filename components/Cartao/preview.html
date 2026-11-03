@@ -1,0 +1,12 @@
+<!-- @dsCard group="Estrutura" height=190 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"></head>
+<body>
+<div id="root" class="rl-raiz"></div>
+<script>
+var R = window.Rural, h = React.createElement;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div',{className:'rl-pilha'},h(R.Cartao,{titulo:'Capital comprometido',info:'Soma do que você assinou em cada fundo.',acao:h(R.Botao,{variante:'fantasma'},'Exportar')},h('div',{className:'rl-indicadores'},h(R.Indicador,{rotulo:'Comprometido',valor:R.formatarMoeda(2450000)}),h(R.Indicador,{rotulo:'Chamado',valor:R.formatarMoeda(1592500),barra:0.65,detalhe:'65% do comprometido'}),h(R.Indicador,{rotulo:'TVPI',valor:R.formatarMultiplo(1.35)})))));
+</script>
+</body>
+</html>

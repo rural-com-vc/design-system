@@ -1,0 +1,12 @@
+<!-- @dsCard group="Dados" height=104 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"></head>
+<body>
+<div id="root" class="rl-raiz"></div>
+<script>
+var R = window.Rural, h = React.createElement;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div',{className:'rl-indicadores',style:{padding:16}},h(R.Indicador,{rotulo:'Patrimônio líquido',valor:R.formatarMoeda(3180000)}),h(R.Indicador,{rotulo:'TIR líquida',valor:R.formatarPercentual(0.184),tom:'positivo'}),h(R.Indicador,{rotulo:'DPI',valor:R.formatarMultiplo(0.42)}),h(R.Indicador,{rotulo:'Resultado do mês',valor:'− '+R.formatarMoeda(48200),tom:'negativo',detalhe:'Orçado − R$ 30.000,00'})));
+</script>
+</body>
+</html>

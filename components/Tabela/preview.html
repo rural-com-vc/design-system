@@ -1,0 +1,12 @@
+<!-- @dsCard group="Dados" height=260 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"></head>
+<body>
+<div id="root" class="rl-raiz"></div>
+<script>
+var R = window.Rural, h = React.createElement;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div',{style:{padding:16}},h(R.Tabela,{colunas:[{chave:'conta',rotulo:'Conta'},{chave:'real',rotulo:'Realizado',num:true},{chave:'orc',rotulo:'Orçado',num:true}],linhas:[{secao:'Receitas'},{conta:'Taxa de administração',real:R.formatarMoeda(412000),orc:R.formatarMoeda(400000)},{conta:'Eventos',real:R.formatarMoeda(96500),orc:R.formatarMoeda(120000)},{secao:'Despesas'},{conta:'Pessoal',real:'− '+R.formatarMoeda(301000),orc:'− '+R.formatarMoeda(295000)},{conta:'Resultado',real:R.formatarMoeda(207500),orc:R.formatarMoeda(225000),resultado:true}]})));
+</script>
+</body>
+</html>
