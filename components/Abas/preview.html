@@ -1,4 +1,4 @@
-<!-- @dsCard group="Navegação" height=190 -->
+<!-- @dsCard group="Navegação" height=240 -->
 <!doctype html>
 <html>
 <head><meta charset="utf-8"></head>
@@ -6,7 +6,7 @@
 <div id="root" class="rl-raiz"></div>
 <script>
 var R = window.Rural, h = React.createElement;
-ReactDOM.createRoot(document.getElementById('root')).render(h('div',{className:'rl-pilha'},h(R.Abas,{estilo:'barra',rotulo:'BUs',itens:[{rotulo:'Todas',ativo:true},{rotulo:'Rural Asset'},{rotulo:'Rural Capital'},{rotulo:'Rural Mídia'}]}),h(R.Abas,{rotulo:'Vistas',itens:[{rotulo:'DRE',ativo:true},{rotulo:'Lançamentos'},{rotulo:'Fluxo de caixa'}]}),h('div',{className:'rl-linha',style:{padding:0}},h(R.Abas,{estilo:'segmentado',rotulo:'Período',itens:[{rotulo:'Mensal'},{rotulo:'Trimestral',ativo:true},{rotulo:'Anual'}]}),h(R.Abas,{estilo:'atalhos',rotulo:'Atalhos',itens:[{rotulo:'Mês atual',ativo:true},{rotulo:'Mês anterior'},{rotulo:'Ano'}]}))));
+ReactDOM.createRoot(document.getElementById('root')).render(h('div',{className:'rl-pilha'},h(R.Abas,{estilo:'barra',rotulo:'BUs',itens:[{rotulo:'Todas',ativo:true},{rotulo:'Rural Asset'},{rotulo:'Rural Capital'},{rotulo:'Rural Mídia'}]}),h(R.Abas,{estilo:'sub',rotulo:'Regulamento e prazos',itens:[{rotulo:'Prazos',ativo:true},{rotulo:'Enquadramento'},{rotulo:'Tópicos do regulamento'}]}),h(R.Abas,{rotulo:'Vistas',itens:[{rotulo:'DRE',ativo:true},{rotulo:'Lançamentos'},{rotulo:'Fluxo de caixa'}]}),h('div',{className:'rl-linha',style:{padding:0}},h(R.Abas,{estilo:'segmentado',rotulo:'Período',itens:[{rotulo:'Mensal'},{rotulo:'Trimestral',ativo:true},{rotulo:'Anual'}]}),h(R.Abas,{estilo:'atalhos',rotulo:'Atalhos',itens:[{rotulo:'Mês atual',ativo:true},{rotulo:'Mês anterior'},{rotulo:'Ano'}]}))));
 </script>
 </body>
 </html>

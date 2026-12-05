@@ -1,7 +1,7 @@
 /* Rural Design System — generated from tokens.json */
 :root, [data-theme="light"] {
   --verde: #7bbc60; /* Verde Rural, a cor da marca (símbolo do logo). Usar em poucos realces: barra de progresso, sublinhado da aba ativa, dia de hoje, passos concluídos. Nunca como cor de texto sobre branco (2,3:1). */
-  --verde-escuro: #4e8a37; /* Texto e ícone verdes: item ativo do menu, selo ok, links de ação. No claro dá 4,2:1 sobre `cartao` e 3,8:1 sobre `verde-claro` (valor da fonte, abaixo de 4,5:1): usar em 14px+ com peso 500 ou mais. No escuro passa de 8:1. */
+  --verde-escuro: #43792f; /* Texto e ícone verdes: item ativo do menu, selo ok, links de ação, resumo de formulário recolhido. No claro dá 5,2:1 sobre `cartao`, 4,9:1 sobre `fundo` e 4,7:1 sobre `verde-claro` (escurecido de #4E8A37 em 12/2026 para passar de 4,5:1 em qualquer tamanho). No escuro passa de 8:1. */
   --verde-claro: #eef6ea; /* Fundo de realce verde: item ativo do menu, selo ok, aviso informativo, linha de resultado da DRE, hover de célula. */
   --verde-borda: #cde6c2; /* Borda do selo ok e de qualquer elemento sobre `verde-claro`. */
   --fundo: #f8f8f6; /* Fundo da página, cabeçalho de tabela de calendário, linhas de grupo e de seção da DRE. */
@@ -11,10 +11,10 @@
   --borda: #e7e7e3; /* Toda borda e divisória: cartões, tabelas, campos, menu lateral. Uma espessura só, 1px. */
   --texto: #1c1c1a; /* Texto principal sobre `fundo`, `cartao` e `fundo-suave`. Também o fundo do botão principal. */
   --texto-2: #5f5f5a; /* Texto secundário sobre `fundo` e `cartao`: subtítulos, rótulos de campo, cabeçalhos de tabela, itens inativos do menu. */
-  --texto-3: #8a8a84; /* Texto mudo: dicas, ícone (i), valor orçado sob o realizado, selo desligado. No claro dá 3,5:1 sobre `cartao` (valor da fonte, abaixo de 4,5:1): só para informação que se repete em outro lugar, nunca para o único rótulo de um dado. */
+  --texto-3: #6e6e68; /* Texto mudo: dicas, ícone (i), placeholder, notas sob números de destaque, valor orçado sob o realizado, selo desligado. Dá 5,1:1 sobre `cartao` e 4,8:1 sobre `fundo` no claro (escurecido de #8A8A84 em 12/2026) e 5,2:1 sobre `cartao` no escuro: pode levar informação, mas segue abaixo de `texto-2` na hierarquia. */
   --principal: var(--texto); /* Fundo do botão principal e do item ativo do controle segmentado. A marca usa tinta, não verde, para a ação principal. */
   --sobre-principal: #ffffff; /* Texto e ícone sobre `principal`. */
-  --foco: #4e8a37; /* Anel de foco do teclado: contorno sólido de 2px, afastado 2px. Passa de 3:1 sobre `fundo`, `cartao` e `verde-claro` nos dois temas. */
+  --foco: #4e8a37; /* Anel de foco do teclado: contorno sólido de 2px, afastado 2px. Passa de 3:1 sobre `fundo`, `cartao` e `verde-claro` nos dois temas. Fica no verde original (#4E8A37) no claro: o anel não é texto. Também é o `accent-color` da página (caixas de seleção, rádios, barras nativas). */
   --erro: #b42318; /* Texto e ícone de erro, valor negativo, botão de perigo, barra em risco. Sobre `cartao` e `erro-fundo`. */
   --erro-fundo: #fef3f2; /* Fundo do aviso de erro, do selo de risco e do hover do botão de perigo. */
   --erro-borda: #fda29b; /* Borda do selo de risco e do botão de perigo. */
@@ -28,6 +28,14 @@
   --grafico-4: #0f9ed5; /* Gráficos: Club Deal / categoria à parte. */
   --grafico-5: #e97132; /* Gráficos: outros produtos. */
   --grafico-nao-chamado: #e8e8e8; /* Gráficos: capital comprometido ainda não chamado, ou o resto de um total. */
+  --grafico-a-chamar: #a3a39c; /* Painel do fundo (FIP): capital comprometido que falta chamar, e a primeira série neutra de alocação. Em barra, o trecho a chamar pode ir tracejado sobre `chip`. */
+  --grafico-chamado: #3e6e96; /* Painel do fundo: capital chamado (integralizado). Texto sobre ele em `sobre-grafico-chamado` (5,4:1 no claro, 5,3:1 no escuro). */
+  --sobre-grafico-chamado: #ffffff; /* Rótulo escrito dentro do segmento `grafico-chamado`. */
+  --grafico-aplicado: #4e8a37; /* Painel do fundo: aplicado em deals (Ativos Alvo) e o caixa investido. Rótulo dentro do segmento em #141414 (no claro dá 4,4:1, abaixo de 4,5:1: só 12px+ com peso 500, e o valor se repete na legenda). */
+  --grafico-gasto: #c27c1e; /* Painel do fundo: gastos (taxas, custos dos deals, despesas) e a linha do hurdle IPCA + 6% a.a. no gráfico de rentabilidade. Não é cor de texto sobre `cartao` (3,4:1 no claro); rótulo dentro do segmento em #141414 (5,4:1). */
+  --grafico-distribuido: #7a5aa6; /* Painel do fundo: distribuído aos cotistas; quinta série de alocação. */
+  --grafico-extra: #b23b3b; /* Sexta série de alocação. Não usar para dizer risco: risco é `erro` com uma palavra. */
+  --veu: rgba(20, 20, 18, 0.45); /* Fundo escurecido atrás de uma janela (`dialog::backdrop`). */
   --bu-holding: #867b70; /* Cor da BU Rural Holding em gráficos, marcadores e legendas. */
   --bu-capital: #00807f; /* Cor da BU Rural Capital. */
   --bu-asset: #7bbd60; /* Cor da BU Rural Asset (o verde da marca). */
@@ -35,6 +43,9 @@
   --bu-midia: #8a6bc1; /* Cor da BU Rural Mídia. */
   --bu-eventos: #e0b23a; /* Cor da BU Rural Eventos. */
   --sombra-painel: -8px 0 24px rgba(0,0,0,.12); /* Só no painel que desliza da direita (detalhe de lançamento). Cartões não têm sombra: usam `borda`. */
+  --sombra-janela: 0 16px 48px rgba(0,0,0,.18); /* Janela (`dialog`) aberta sobre a página, com `veu` atrás. */
+  --sombra-dica: 0 4px 12px rgba(0,0,0,.12); /* Balão da explicação do (i). */
+  --sombra-aba-ativa: 0 1px 2px rgba(0,0,0,.06); /* Item ativo das sub-abas (`Abas` estilo `sub`), que sobe do trilho `chip`. */
 }
 [data-theme="dark"] {
   --verde: #7bbc60;
@@ -65,6 +76,14 @@
   --grafico-4: #0f9ed5;
   --grafico-5: #e97132;
   --grafico-nao-chamado: #595959;
+  --grafico-a-chamar: #8a8a84;
+  --grafico-chamado: #5b8fb9;
+  --sobre-grafico-chamado: #141414;
+  --grafico-aplicado: #9bd083;
+  --grafico-gasto: #e0a458;
+  --grafico-distribuido: #b08cd1;
+  --grafico-extra: #d17a7a;
+  --veu: rgba(20, 20, 18, 0.45);
 }
 :root {
   --esp-4: 4px; /* Rótulo acima do valor; gap entre itens do menu (2px nele). */

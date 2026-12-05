@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"Rural","components":[{"name":"Botao"},{"name":"Selo"},{"name":"Cartao"},{"name":"Campo"},{"name":"Abas"},{"name":"Aviso"},{"name":"Barra"},{"name":"Indicador"},{"name":"Tabela"},{"name":"Valor"},{"name":"MenuLateral"}]} */
+/* @ds-bundle: {"format":4,"namespace":"Rural","components":[{"name":"Botao"},{"name":"Selo"},{"name":"Cartao"},{"name":"Campo"},{"name":"Abas"},{"name":"Aviso"},{"name":"Barra"},{"name":"Indicador"},{"name":"Tabela"},{"name":"Valor"},{"name":"MenuLateral"},{"name":"Janela"}]} */
 (function () {
   var React = window.React, h = React.createElement;
   function cx() { return Array.prototype.filter.call(arguments, Boolean).join(' '); }
@@ -24,7 +24,7 @@
 
   function Cartao(p) {
     var topo = (p.titulo || p.acao) ? h('div', { className: 'rl-cartao-topo' },
-      p.titulo && h('h2', null, p.titulo, p.info && h('span', { className: 'rl-info', title: p.info, 'aria-label': p.info, role: 'img' }, 'i')),
+      p.titulo && h('h2', null, p.titulo, p.info && h('span', { className: 'rl-info', tabIndex: 0, role: 'note', 'aria-label': p.info, 'data-dica': p.info }, 'i')),
       p.acao && h('div', { className: 'rl-cartao-acao' }, p.acao)) : null;
     return h('section', { className: cx('rl-cartao', p.className) }, topo, p.children);
   }
@@ -98,9 +98,23 @@
       p.usuario && h('div', { className: 'rl-lateral-usuario' }, h('strong', null, p.usuario), p.sair));
   }
 
+  function Janela(p) {
+    var ref = React.useRef(null);
+    React.useEffect(function () {
+      var d = ref.current; if (!d || p.embutida) return;
+      if (p.aberta && !d.open) d.showModal(); else if (!p.aberta && d.open) d.close();
+    }, [p.aberta, p.embutida]);
+    var fechar = function () { if (p.aoFechar) p.aoFechar(); };
+    return h('dialog', { ref: ref, className: cx('rl-janela', p.embutida && 'rl-janela-embutida'), open: p.embutida ? true : undefined, 'aria-label': p.titulo,
+        onClose: fechar, onClick: function (e) { if (e.target === ref.current && !p.embutida) ref.current.close(); } },
+      h('div', { className: 'rl-janela-topo' }, h('h2', null, p.titulo),
+        h(Botao, { variante: 'fantasma', className: 'rl-janela-fechar', onClick: function () { if (p.embutida) fechar(); else ref.current.close(); } }, h('i', { className: 'ph ph-x', 'aria-hidden': true }), 'Fechar')),
+      h('div', { className: 'rl-janela-corpo' }, p.children));
+  }
+
   window.Rural = Object.assign(window.Rural || {}, {
     Botao: Botao, Selo: Selo, Cartao: Cartao, Campo: Campo, Abas: Abas, Aviso: Aviso, Barra: Barra,
-    Indicador: Indicador, Tabela: Tabela, Valor: Valor, MenuLateral: MenuLateral,
+    Indicador: Indicador, Tabela: Tabela, Valor: Valor, MenuLateral: MenuLateral, Janela: Janela,
     formatarMoeda: formatarMoeda, formatarPercentual: formatarPercentual, formatarMultiplo: formatarMultiplo
   });
 })();

@@ -1,0 +1,12 @@
+<!-- @dsCard group="Estrutura" height=300 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"></head>
+<body>
+<div id="root" class="rl-raiz" style="padding:16px"></div>
+<script>
+var R = window.Rural, h = React.createElement;
+ReactDOM.createRoot(document.getElementById('root')).render(h(R.Janela,{embutida:true,aberta:true,titulo:'Ficha do fundo [exemplo]',aoFechar:function(){}},h('div',{className:'rl-indicadores'},h(R.Indicador,{rotulo:'Capital comprometido',valor:R.formatarMoeda(10000000)}),h(R.Indicador,{rotulo:'Prazo da classe',valor:'10 anos'}),h(R.Indicador,{rotulo:'Situação',valor:'Investimento'}))));
+</script>
+</body>
+</html>
